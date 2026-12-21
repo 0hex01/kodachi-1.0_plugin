@@ -343,7 +343,7 @@ def launch(iso, gui):
         pane.sendall(b'J' if gui else b'K')
         reply = pane.recv(256).decode(errors='replace')
     if not reply or reply == 'No change' or 'unknown' in reply.lower():
-        raise RuntimeError('Install Terminal9 3.1+kodachi3 and reopen Terminal9 for Kodachi VM support.')
+        raise RuntimeError('Install Terminal9 3.1 and reopen Terminal9 for Kodachi VM support.')
     print(reply)
     return 0
 

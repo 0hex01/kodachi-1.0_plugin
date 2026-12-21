@@ -8,7 +8,7 @@ Special thanks to **Warith Al Maawali** for creating Kodachi OS and for granting
 
 ## Install
 
-Install `terminal9_3.1-11_amd64.deb` (package version `3.1+kodachi11`) on Kodachi or Debian 13 and restart Terminal9. Debian packages required for building and running include `build-essential`, `pkg-config`, `libgtk-3-dev`, `python3`, `sudo`, `7zip`, `fakeroot`, `e2fsprogs`, `qemu-utils`, `qemu-system-x86` and `qemu-system-gui`.
+Install `terminal9_3.1-11_amd64.deb` (version `3.1`) on Kodachi or Debian 13 and restart Terminal9. Debian packages required for building and running include `build-essential`, `pkg-config`, `libgtk-3-dev`, `python3`, `sudo`, `7zip`, `fakeroot`, `e2fsprogs`, `qemu-utils`, `qemu-system-x86` and `qemu-system-gui`.
 
 In a regular Terminal9 pane, install the complete bundle with the built-in command.
 
@@ -23,7 +23,7 @@ Confirm replacement if prompted and authenticate with sudo. Both commands are av
 Run `make install` in the complete source directory and open a new Terminal9
 pane. This restores the runner, native module, agreement and manifest even
 when the current shell still remembers an earlier installation. Terminal9
-`3.1+kodachi5` also repairs the bundle when you repeat the `plugin` command.
+`3.1` also repairs the bundle when you repeat the `plugin` command.
 
 ## Launch
 
