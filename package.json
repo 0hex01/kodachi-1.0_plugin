@@ -1,0 +1,37 @@
+{
+  "name": "@0hex01/kodachi-plugin",
+  "version": "1.0.0",
+  "description": "Kodachi OS XFCE live VM plugin for Terminal9: serial console or graphical desktop via QEMU with LUKS-encrypted saved workspaces <https://terminal9.neocities.org/kodachi.html>",
+  "files": [
+    "9vm-kodachi.bash",
+    "9vm-kodachi.so",
+    "9vm-kodachi.py",
+    "9vm-kodachi-agreement.txt",
+    "Makefile",
+    "include",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/0hex01/kodachi-1.0_plugin.git"
+  },
+  "keywords": [
+    "terminal9",
+    "kodachi",
+    "privacy",
+    "security",
+    "qemu",
+    "vm",
+    "plugin"
+  ],
+  "author": "0hex01 (Michael McClure)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/0hex01/kodachi-1.0_plugin/issues"
+  },
+  "homepage": "https://terminal9.neocities.org/kodachi.html"
+}
