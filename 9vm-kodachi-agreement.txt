@@ -1,0 +1,246 @@
+KODACHI OS
+AUTHORIZATION OF USE, TERMS OF SERVICE AND GENERAL USE LICENSE
+Terminal9 Plugin Integration Agreement
+PART I — ACKNOWLEDGMENT AND AUTHORIZATION OF USE
+1. Acknowledgment and Appreciation
+
+First and foremost, we would like to express our sincere appreciation and gratitude to Warith Al Maawali, the creator, developer, and maintainer of Kodachi OS.
+
+We recognize and appreciate the considerable dedication, expertise, and continued commitment that Warith Al Maawali has invested in creating, developing, maintaining, and improving Kodachi OS. His work in providing a privacy-focused operating system and its associated security tools represents a valuable contribution to the open technology and cybersecurity communities.
+
+We further acknowledge the importance of respecting the intellectual property, development efforts, licensing requirements, and ownership rights associated with Kodachi OS.
+
+Terminal9 formally acknowledges and appreciates the permission already granted by Warith Al Maawali to incorporate and make Kodachi OS available as a plugin within the Terminal9 platform.
+
+This document establishes the terms and conditions governing the authorized use and integration of Kodachi OS within Terminal9.
+
+2. Purpose of Authorization
+
+The purpose of this agreement is to document and establish the conditions under which Kodachi OS and its associated authorized components are made available as part of the Terminal9 plugin ecosystem.
+
+The integration is intended to provide Terminal9 users with access to supported Kodachi functionality through an organized plugin interface.
+
+The authorization encompasses:
+
+Referencing Kodachi OS as the underlying software and technology provider.
+Identifying Kodachi OS and its creator within the Terminal9 plugin interface and documentation.
+Providing access to authorized Kodachi functionality through the Terminal9 platform.
+Displaying appropriate attribution, copyright notices, and licensing information.
+Integrating approved interfaces and functionality in accordance with the technical and licensing requirements established by Kodachi.
+Making the authorized Kodachi functionality accessible to Terminal9 users in accordance with the applicable terms of use.
+
+This authorization does not imply a transfer of ownership, copyright, trademarks, or intellectual property.
+
+3. Intellectual Property and Attribution
+
+All rights, title, and interest in Kodachi OS, including its original source code, binaries, documentation, branding, trademarks, and associated intellectual property, remain with their respective rights holders.
+
+In particular:
+
+Kodachi OS Creator and Maintainer: Warith Al Maawali
+
+Official Website: https://kodachi.cloud/
+
+Copyright: © Warith Al Maawali
+
+Terminal9 shall provide appropriate attribution wherever Kodachi OS is identified, integrated, or made accessible through the plugin.
+
+Nothing in this agreement shall be interpreted as granting Terminal9 ownership of Kodachi OS or the right to represent itself as the creator or owner of Kodachi.
+
+PART II — KODACHI OS TERMS OF SERVICE AND TERMS OF USE
+4. Incorporation of Official Kodachi Terms
+
+All use of Kodachi OS through Terminal9 remains subject to the applicable official terms, conditions, licensing provisions, and policies published by Kodachi.
+
+The authoritative licensing documentation is available at:
+
+Official Kodachi Website: https://kodachi.cloud/
+Official License and Terms: https://kodachi.cloud/docs/license.html
+Official Support and Licensing Information: https://kodachi.cloud/docs/support.html
+
+The Kodachi Source-Available Noncommercial License, version 1.1 (KSAN-1.1), governs Kodachi-authored materials within its stated scope.
+
+Terminal9 and its users acknowledge that the official Kodachi license takes precedence over any conflicting description or interpretation in this document concerning Kodachi intellectual property.
+
+Where the official Kodachi terms are updated, the applicable published terms shall govern future use to the extent permitted by the applicable authorization.
+
+5. Acceptable Use
+
+Kodachi OS shall only be used for lawful purposes, including:
+
+Personal privacy protection.
+Legitimate cybersecurity research.
+Educational activities.
+Authorized security testing.
+Defensive security operations.
+Lawful network administration.
+Privacy-conscious computing.
+Other legitimate activities consistent with the official Kodachi licensing terms.
+
+Users are responsible for ensuring that their activities comply with applicable laws and regulations.
+
+The Kodachi software and its security capabilities shall not be used to facilitate unauthorized access, unlawful surveillance, malicious activities, or violations of third-party rights.
+
+6. Restrictions on Use
+
+Unless expressly authorized by the appropriate rights holder, users and Terminal9 shall not:
+
+Claim ownership of Kodachi OS or its original components.
+Remove or modify copyright, licensing, or attribution notices.
+Redistribute modified Kodachi builds contrary to the applicable license.
+Repackage or commercially distribute Kodachi materials without the required permissions.
+Use Kodachi trademarks in a manner that implies an unauthorized partnership, endorsement, or ownership relationship.
+Circumvent licensing, subscription, or access-control mechanisms.
+Misrepresent the origin, authorship, or ownership of Kodachi OS.
+7. Commercial and Organizational Use
+
+Kodachi's published KSAN-1.1 license distinguishes personal and noncommercial use from commercial and organizational use.
+
+Commercial integration, product distribution, hosting, resale, and organizational deployment may require a separate written commercial license from Warith Al Maawali.
+
+The permission already granted for the Terminal9 integration shall be interpreted according to its actual scope and conditions.
+
+The inclusion of Kodachi within Terminal9 does not independently grant additional commercial licensing rights beyond those expressly authorized.
+
+Any additional commercial deployment, redistribution, or exploitation of Kodachi intellectual property must be covered by the appropriate written authorization and licensing arrangement where required.
+
+PART III — TERMINAL9 GENERAL USE LICENSE
+8. General License
+
+Subject to the authorization granted by the rights holder and compliance with the applicable Kodachi license, Terminal9 users may access and utilize the authorized Kodachi functionality provided through the plugin.
+
+This general license is limited to the functionality, materials, and permissions expressly made available through the Terminal9 integration.
+
+Users may:
+
+Access the authorized Kodachi functionality through Terminal9.
+Use the plugin for legitimate personal, educational, and authorized professional activities, where their underlying Kodachi license permits such use.
+Consult the associated documentation and technical references.
+Utilize supported functionality in accordance with the intended purpose of the plugin.
+Reference Kodachi OS and its creator with appropriate attribution.
+Access the plugin as part of the Terminal9 platform, subject to availability and applicable usage conditions.
+9. License Limitations
+
+This General Use License does not independently grant:
+
+Ownership or copyright over Kodachi OS.
+Permission to modify or redistribute Kodachi proprietary materials.
+Permission to commercially exploit Kodachi OS beyond the scope of the authorization granted.
+Permission to sublicense Kodachi intellectual property.
+Permission to distribute modified versions or derivative builds.
+Permission to use Kodachi trademarks beyond lawful identification and attribution.
+Permission to remove or circumvent licensing requirements.
+
+All such rights remain subject to the applicable official Kodachi license and any additional written permissions.
+
+10. Third-Party Components
+
+Kodachi OS may incorporate software and components developed by third parties.
+
+Those components remain governed by their respective licenses, including applicable open-source licenses.
+
+Nothing in this agreement supersedes or replaces the licensing obligations applicable to third-party software.
+
+Terminal9 users are responsible for respecting the licensing conditions associated with third-party components where applicable.
+
+11. User Responsibilities
+
+Terminal9 users are responsible for:
+
+Understanding the capabilities and limitations of the Kodachi functionality they access.
+Maintaining compliance with the applicable software licenses.
+Obtaining any additional permissions required for their activities.
+Respecting intellectual property and third-party rights.
+Using the plugin responsibly and lawfully.
+Avoiding activities that could compromise the security, integrity, or availability of systems or services without proper authorization.
+
+Users acknowledge that access to a security or privacy tool does not exempt them from applicable legal obligations.
+
+PART IV — DISCLAIMERS AND LIABILITY
+12. Software Disclaimer
+
+Kodachi OS is provided subject to the warranties, disclaimers, and limitations established in its official license.
+
+Terminal9 does not independently guarantee the availability, performance, security, or suitability of Kodachi OS or its associated services.
+
+Unless separately agreed in writing, neither the inclusion of Kodachi in Terminal9 nor access through the plugin constitutes a guarantee of uninterrupted operation or protection against every security threat.
+
+Users acknowledge that software and security technologies may contain limitations, vulnerabilities, or operational interruptions.
+
+13. Limitation of Liability
+
+To the maximum extent permitted by applicable law, each party remains responsible for its own products, services, representations, and obligations.
+
+Neither the inclusion of Kodachi OS in Terminal9 nor its availability through the plugin shall be interpreted as transferring responsibility for the independent development or maintenance of Kodachi OS to Terminal9.
+
+The limitations and exclusions contained in the official Kodachi license remain applicable to Kodachi materials within their stated scope.
+
+Terminal9 is responsible for its own platform, plugin interface, and integration-related operations, while Kodachi OS remains the responsibility of its respective rights holder and maintainers.
+
+PART V — EFFECTIVE DATE, AUTHORIZATION AND CONTINUITY
+14. Effective Authorization
+
+This Authorization of Use, Terms of Service, and General Use License shall become effective immediately upon its publication and adoption by Terminal9.
+
+The authorization to integrate and utilize Kodachi OS as a Terminal9 plugin has already been granted by Warith Al Maawali, creator and maintainer of Kodachi OS.
+
+Accordingly, no additional signature or approval under this document is required for the previously authorized integration, provided that the integration remains within the scope of the permission already granted.
+
+This agreement formally documents the existing authorization, establishes the applicable usage conditions, and defines the responsibilities associated with making Kodachi OS available through Terminal9.
+
+The effective date of this agreement is December 18, 2026.
+
+15. Amendments and Termination
+
+Any amendments to this agreement must be documented in writing and must not conflict with the applicable Kodachi licensing requirements or the permissions granted by its rights holder.
+
+The authorization and associated usage rights shall remain in effect subject to the terms of the permission granted by Warith Al Maawali and the applicable Kodachi license.
+
+Any withdrawal, restriction, or modification of the original authorization shall be handled in accordance with the applicable agreement and licensing conditions.
+
+Termination or modification of the integration authorization does not transfer ownership of any Kodachi intellectual property to Terminal9.
+
+16. Governing Terms
+
+The use of Kodachi-authored materials remains governed by KSAN-1.1 and any applicable separate written commercial or integration agreement.
+
+KSAN-1.1 identifies the laws of Oman and the courts of Muscat as its governing law and venue, subject to its provisions.
+
+Where any provision of this document conflicts with the applicable official Kodachi license, the official license shall prevail with respect to Kodachi-authored materials.
+
+DOCUMENT INFORMATION
+
+Document Title: Kodachi OS Authorization of Use, Terms of Service and General Use License
+
+Integration Platform: Terminal9
+
+Integration Type: Kodachi OS Plugin
+
+Rights Holder and Creator: Warith Al Maawali
+
+Official Kodachi Website: https://kodachi.cloud/
+
+Applicable License: Kodachi Source-Available Noncommercial License (KSAN-1.1), Version 1.1, subject to applicable separate permissions.
+
+Authorization Status: Previously Granted
+
+Document Status: Effective Immediately
+
+Effective Date: December 18, 2026
+
+ACKNOWLEDGMENT
+
+Terminal9 expresses its sincere appreciation to Warith Al Maawali for creating, developing, and maintaining Kodachi OS and for granting permission to incorporate Kodachi OS into the Terminal9 platform.
+
+We recognize and respect his continued ownership, development, and maintenance of the Kodachi OS project.
+
+This document serves as the formal statement of the authorized integration and the terms governing its use within Terminal9.
+
+Thank you, Warith Al Maawali, for your contribution to the privacy, security, and open technology communities.
+
+KODACHI LIVE VM LOGIN
+
+For both the Terminal9 console and the graphical desktop, use these Kodachi guest credentials.
+
+Login: kodachi
+Password: Security4All
