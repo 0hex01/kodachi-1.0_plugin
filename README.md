@@ -17,6 +17,8 @@ Download and extract the install bundle, then in any Terminal9 pane run
 wget https://github.com/0hex01/kodachi-1.0_plugin/raw/main/9vm-kodachi-1.0.tar.gz -O 9vm-kodachi-1.0.tar.gz
 tar -xzf 9vm-kodachi-1.0.tar.gz
 plugin /path/to/9vm-kodachi-1.0/9vm-kodachi.bash
+9vm-kodachi      # run the plugin — guest console in the pane
+9vm-kodachi gui  # or the desktop in a window
 ```
 
 ### From the source tree
