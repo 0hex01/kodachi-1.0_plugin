@@ -8,6 +8,19 @@ Special thanks to **Warith Al Maawali** for creating Kodachi OS and for granting
 
 ## Install
 
+### From the tarball
+
+Download and extract the install bundle, then in any Terminal9 pane run
+`plugin` with the path to the extracted loader:
+
+```bash
+wget https://github.com/0hex01/kodachi-1.0_plugin/raw/main/9vm-kodachi-1.0.tar.gz -O 9vm-kodachi-1.0.tar.gz
+tar -xzf 9vm-kodachi-1.0.tar.gz
+plugin /path/to/9vm-kodachi-1.0/9vm-kodachi.bash
+```
+
+### From the source tree
+
 Install `terminal9-3.1.deb` (version `3.1`) on Kodachi or Debian 13 and restart Terminal9. Debian packages required for building and running include `build-essential`, `pkg-config`, `libgtk-3-dev`, `python3`, `sudo`, `7zip`, `fakeroot`, `e2fsprogs`, `qemu-utils`, `qemu-system-x86` and `qemu-system-gui`.
 
 In a regular Terminal9 pane, install the complete bundle with the built-in command.
