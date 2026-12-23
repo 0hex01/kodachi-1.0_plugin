@@ -35,6 +35,24 @@ def authenticate(*, plugin_install=False):
         raise RuntimeError('Authentication cancelled or unsuccessful.')
 
 
+def ensure_qemu(gui):
+    probes = [('qemu-system-x86', Path(QEMU).is_file()),
+              ('qemu-utils', shutil.which('qemu-img') is not None)]
+    if gui:
+        probes.append(('qemu-system-gui',
+                       any(Path('/usr/lib').glob('*/qemu/ui-gtk.so'))))
+    missing = [pkg for pkg, ok in probes if not ok]
+    if not missing:
+        return
+    print('Installing QEMU: ' + ' '.join(missing))
+    # authenticate() left a fresh sudo ticket, so apt runs unattended here.
+    cmd = ['/usr/bin/sudo', 'apt', 'install', '-y', *missing]
+    if subprocess.run(cmd).returncode:
+        raise RuntimeError('QEMU installation failed. Run: sudo apt install ' + ' '.join(missing))
+    if not Path(QEMU).is_file() or not shutil.which('qemu-img'):
+        raise RuntimeError('QEMU is still unavailable after apt install.')
+
+
 def install():
     PLUGINS.mkdir(mode=0o700, parents=True, exist_ok=True)
     if PLUGINS.is_symlink():
@@ -363,6 +381,7 @@ def main(mode):
     if not consent():
         print('Kodachi launch cancelled.')
         return 1
+    ensure_qemu(mode == 'gui')
     iso = select_iso(folder)
     return launch(iso, mode == 'gui') if iso else 0
 

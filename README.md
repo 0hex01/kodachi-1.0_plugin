@@ -23,7 +23,7 @@ plugin /path/to/9vm-kodachi-1.0/9vm-kodachi.bash
 
 ### From the source tree
 
-Install `terminal9-3.1.deb` (version `3.1`) on Kodachi or Debian 13 and restart Terminal9. Debian packages required for building and running include `build-essential`, `pkg-config`, `libgtk-3-dev`, `python3`, `sudo`, `7zip`, `fakeroot`, `e2fsprogs`, `qemu-utils`, `qemu-system-x86` and `qemu-system-gui`.
+Install `terminal9-3.1.deb` (version `3.1`) on Kodachi or Debian 13 and restart Terminal9. Debian packages required for building and running include `build-essential`, `pkg-config`, `libgtk-3-dev`, `python3`, `sudo`, `7zip`, `fakeroot`, `e2fsprogs`, `qemu-utils`, `qemu-system-x86` and `qemu-system-gui` — the QEMU packages are installed automatically (`sudo apt install`) on the first `9vm-kodachi`/`9vm-kodachi gui` run if missing.
 
 In a regular Terminal9 pane, install the complete bundle with the built-in command.
 
